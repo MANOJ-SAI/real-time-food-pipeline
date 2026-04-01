@@ -1,0 +1,73 @@
+{
+  "foods": [
+    {
+      "food_name": "Chicken Biryani",
+      "ingredients": [
+        {
+          "ingredient_name": "Rice",
+          "std_qty_g": 200,
+          "calories_per_100g": 130,
+          "protein_per_100g": 2.7
+        },
+        {
+          "ingredient_name": "Chicken",
+          "std_qty_g": 150,
+          "calories_per_100g": 239,
+          "protein_per_100g": 27.3
+        },
+        {
+          "ingredient_name": "Oil",
+          "std_qty_g": 20,
+          "calories_per_100g": 884,
+          "protein_per_100g": 0
+        }
+      ]
+    },
+    {
+      "food_name": "Mango Juice",
+      "ingredients": [
+        {
+          "ingredient_name": "Mango Pulp",
+          "std_qty_g": 180,
+          "calories_per_100g": 60,
+          "protein_per_100g": 0.8
+        },
+        {
+          "ingredient_name": "Sugar",
+          "std_qty_g": 20,
+          "calories_per_100g": 387,
+          "protein_per_100g": 0
+        },
+        {
+          "ingredient_name": "Water",
+          "std_qty_g": 100,
+          "calories_per_100g": 0,
+          "protein_per_100g": 0
+        }
+      ]
+    },
+    {
+      "food_name": "Dry Fruit Mix",
+      "ingredients": [
+        {
+          "ingredient_name": "Almonds",
+          "std_qty_g": 50,
+          "calories_per_100g": 579,
+          "protein_per_100g": 21.2
+        },
+        {
+          "ingredient_name": "Cashews",
+          "std_qty_g": 50,
+          "calories_per_100g": 553,
+          "protein_per_100g": 18.2
+        },
+        {
+          "ingredient_name": "Raisins",
+          "std_qty_g": 30,
+          "calories_per_100g": 299,
+          "protein_per_100g": 3.1
+        }
+      ]
+    }
+  ]
+}

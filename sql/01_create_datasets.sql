@@ -1,0 +1,4 @@
+-- BigQuery dataset creation (run later in GCP)
+-- CREATE SCHEMA `real-time-food-pipeline-1.food_bronze`;
+-- CREATE SCHEMA `real-time-food-pipeline-1.food_silver`;
+-- CREATE SCHEMA `real-time-food-pipeline-1.food_gold`;

@@ -1,0 +1,11 @@
+recipe_sk,food_name,ingredient_name,std_qty_g,valid_from,valid_to,is_current
+1,Chicken Biryani,Rice,200,2025-01-01 00:00:00,2025-12-31 23:59:59,FALSE
+2,Chicken Biryani,Rice,210,2026-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+3,Chicken Biryani,Chicken,150,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+4,Chicken Biryani,Oil,20,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+5,Mango Juice,Mango Pulp,180,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+6,Mango Juice,Sugar,20,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+7,Mango Juice,Water,100,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+8,Dry Fruit Mix,Almonds,50,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+9,Dry Fruit Mix,Cashews,50,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
+10,Dry Fruit Mix,Raisins,30,2025-01-01 00:00:00,2262-04-11 23:47:16,TRUE
