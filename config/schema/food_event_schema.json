@@ -6,7 +6,7 @@
     "ingredient_name",
     "actual_qty_g",
     "calories",
-    "protein",
+    "protein_g",
     "plant_id",
     "shift",
     "event_timestamp"

@@ -4,6 +4,7 @@ from app.common.constants import BRONZE_DIR, SILVER_CURATED_DIR, SILVER_ERROR_DI
 from app.local_simulator.local_storage import append_jsonl, write_parquet
 from app.common.logger import get_logger
 
+# what pipeline layer to write
 logger = get_logger("Writer")
 
 

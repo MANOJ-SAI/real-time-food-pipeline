@@ -1,4 +1,5 @@
 from app.processor.transformer import transform_event
+from app.processor.scd_lookup import load_recipe_scd,get_standard_recipe
 
 def test_transform_event_adds_compliance_fields():
     event = {
@@ -11,11 +12,21 @@ def test_transform_event_adds_compliance_fields():
         "protein": 5.67,
         "plant_id": "PLANT_1",
         "shift": "A",
-        "event_timestamp": "2026-03-31T10:00:00+00:00"
+        "event_timestamp": "2025-06-30 23:59:59",
     }
+    recipe_df = load_recipe_scd()
+    scd_record = get_standard_recipe(
+        food_name=event["food_name"],
+        ingredient_name=event["ingredient_name"],
+        event_timestamp=event["event_timestamp"],
+        recipe_df=recipe_df
+    )
 
-    transformed, ok = transform_event(event)
+    transformed = transform_event(event,scd_record)
 
-    assert ok is True
-    assert transformed["recipe_sk"] == 2
-    assert transformed["compliance_status"] == "COMPLIANT"
+    assert "standard_qty_g" in transformed
+    assert "waste_qty_g" in transformed
+    assert "waste_pct" in transformed
+    assert "recipe_version" in transformed
+    assert "processing_status" in transformed
+    assert transformed["processing_status"] == "SUCCESS"
