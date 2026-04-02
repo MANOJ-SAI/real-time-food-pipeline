@@ -10,7 +10,7 @@ from app.common.constants import (
     GOLD_DIR,
 )
 from app.common.logger import get_logger
-from config.settings import MONITORING_DIR
+from app.settings import MONITORING_DIR
 
 # ONLY simulator-side local landing support
 logger = get_logger("local_storage")

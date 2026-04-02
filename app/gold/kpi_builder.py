@@ -2,7 +2,7 @@ import pandas as pd
 
 from app.common.file_utils import jsonl_to_dataframe, write_dataframe_csv_parquet
 from app.common.logger import get_logger
-from config.settings import (
+from app.settings import (
     GOLD_FOOD_SUMMARY_CSV,
     GOLD_FOOD_SUMMARY_PARQUET,
     GOLD_KITCHEN_SUMMARY_CSV,
@@ -134,19 +134,22 @@ def build_food_summary(curated_df: pd.DataFrame) -> pd.DataFrame:
 
 
 
-def build_gold_outputs() -> None:
+def build_gold_outputs() -> []:
     logger.info("Building Gold outputs started")
 
     curated_df, error_df = materialize_silver_outputs()
+    curated_count = len(curated_df)
 
     logger.info(
-        f"Silver materialization summary curated_rows={len(curated_df)} "
+        f"Silver materialization summary curated_rows={curated_count} "
         f"error_rows={len(error_df)}"
     )
 
     recipe_compliance_df = build_recipe_compliance_summary(curated_df)
     kitchen_summary_df = build_plant_summary(curated_df)
+    plant_summary_count = len(kitchen_summary_df)
     food_summary_df = build_food_summary(curated_df)
+    food_summary_count = len(food_summary_df)
 
     if not recipe_compliance_df.empty:
         write_dataframe_csv_parquet(
@@ -176,3 +179,4 @@ def build_gold_outputs() -> None:
         logger.warning("Food Gold summary empty; skipping write")
 
     logger.info("Building Gold outputs completed")
+    return plant_summary_count,food_summary_count,curated_count
