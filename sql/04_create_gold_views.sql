@@ -1,4 +1,4 @@
-CREATE OR REPLACE VIEW `your_project.food_gold.v_food_kpis` AS
+CREATE OR REPLACE VIEW `food-monitoring-pipeline-dev.food_gold.v_food_kpis` AS
 SELECT
   COUNT(*) AS total_events,
   COUNTIF(compliance_status = 'COMPLIANT') AS compliant_count,

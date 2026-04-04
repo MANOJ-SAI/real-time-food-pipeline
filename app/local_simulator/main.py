@@ -1,5 +1,6 @@
 import time
 
+from app.cloud.gcs_uploader import upload_pipeline_outputs_to_gcs
 from app.common.file_utils import reset_output_files
 from app.common.logger import get_logger
 from app.gold.kpi_builder import build_gold_outputs
@@ -77,6 +78,9 @@ def main():
     # build the error summary report
     build_error_summary()
 
+    uploaded_count = upload_pipeline_outputs_to_gcs()
+
+    logger.info(f"Pipeline outputs uploaded to GCS count={uploaded_count}")
     logger.info("Local streaming simulation completed")
 
 

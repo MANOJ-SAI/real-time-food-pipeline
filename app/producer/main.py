@@ -12,12 +12,13 @@ logger = get_logger("producer")
 def health():
     return {"status": "producer is running"}, 200
 
+
 # producer/main.py is an API-oriented producer entrypoint built with Flask
 # that supports single-event generation per request,
 # which is closer to how I would expose event production as a service in a cloud deployment.
 @app.route("/generate", methods=["GET", "POST"])
 def generate():
-    events = generate_food_event() # alternative producer
+    events = generate_food_event()  # alternative producer
     logger.info(f"Generated {len(events)} food events")
     return jsonify(events), 200
 

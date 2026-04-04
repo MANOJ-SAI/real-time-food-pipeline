@@ -5,7 +5,6 @@ import pandas as pd
 from app.common.logger import get_logger
 from app.settings import RECIPE_SCD_FILE
 
-DIM_PATH = Path("configs/recipe_standard_dim_seed.csv")
 logger = get_logger("scd_lookup")
 
 

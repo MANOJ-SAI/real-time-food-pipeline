@@ -1,5 +1,5 @@
 -- Silver curated table
-CREATE TABLE IF NOT EXISTS `your_project.food_silver.food_events_curated` (
+CREATE TABLE IF NOT EXISTS `food-monitoring-pipeline-dev.food_silver.food_events_curated` (
   event_id STRING,
   batch_id STRING,
   food_name STRING,
@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS `your_project.food_silver.food_events_curated` (
 );
 
 -- Silver error table
-CREATE TABLE IF NOT EXISTS `your_project.food_silver.food_events_error` (
+CREATE TABLE IF NOT EXISTS `food-monitoring-pipeline-dev.food_silver.food_events_error` (
   raw_payload JSON,
   error_reason STRING,
   ingested_at TIMESTAMP,

@@ -8,3 +8,14 @@ dist/
 build/
 *.egg-info/
 .pytest_cache/
+
+
+credentials/
+*.json
+
+data/
+reports/
+
+.vscode/
+
+__init__.py

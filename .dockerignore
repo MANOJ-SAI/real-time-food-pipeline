@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual envs
+venv/
+.venv/
+
+# Git
+.git/
+.gitignore
+
+# Local runtime artifacts
+data/
+logs/
+app/common/logs/
+app/local_simulator/logs/
+app/producer/logs/
+tests/logs/
+
+# Credentials / secrets
+credentials/
+.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+
+# Optional exclusions
+tests/
+docs/
+tmp.py
+run_local.ps1
+README.md
+sql/
