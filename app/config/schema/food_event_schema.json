@@ -1,0 +1,14 @@
+{
+  "required_fields": [
+    "event_id",
+    "batch_id",
+    "food_name",
+    "ingredient_name",
+    "actual_qty_g",
+    "calories",
+    "protein_g",
+    "plant_id",
+    "shift",
+    "event_timestamp"
+  ]
+}

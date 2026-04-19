@@ -39,5 +39,5 @@ def validate_event(event: dict) -> tuple[bool, list[str]]:
     # shift validation
     if event.get("shift") and event.get("shift") not in ALLOWED_SHIFTS:
         errors.append(f"Invalid shift: {event['shift']}")
-
+    logger.info(f"Validating event batch_id={event.get('batch_id')} is done and{errors}")
     return len(errors) == 0, errors

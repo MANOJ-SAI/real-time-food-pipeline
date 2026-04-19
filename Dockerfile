@@ -7,24 +7,25 @@ ENV PYTHONUNBUFFERED=1
 # Set working directory
 WORKDIR /app
 
-# Install system dependencies (optional but useful for pandas compatibility)
+# Install system dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy only requirements first for better Docker layer caching
+# Copy requirements first for layer caching
 COPY requirements.txt .
 
 # Install Python dependencies
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir -r requirements.txt
 
-# Copy application code and config assets
+# Copy the entire app package (includes config)
 COPY app ./app
-COPY config ./config
 
-# Cloud Run sets PORT automatically (usually 8080)
+# Cloud Run sets PORT automatically
 ENV PORT=8080
 
-# Start the Flask app via Gunicorn
+RUN ls -R /app/app/config
+
+# Start app
 CMD exec gunicorn --bind :$PORT --workers 1 --threads 8 --timeout 0 app.api.main:app

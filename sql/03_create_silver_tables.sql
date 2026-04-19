@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS `food-monitoring-pipeline-dev.food_silver.food_events
 
 -- Silver error table
 CREATE TABLE IF NOT EXISTS `food-monitoring-pipeline-dev.food_silver.food_events_error` (
-  raw_payload JSON,
+  raw_payload STRING,
   error_reason STRING,
   ingested_at TIMESTAMP,
   pipeline_version STRING

@@ -3,7 +3,8 @@ from pathlib import Path
 
 from app.common.logger import get_logger
 
-SCHEMA_PATH = Path("config/schema/food_event_schema.json")
+BASE_DIR = Path(__file__).resolve().parent  # e.g., /app/app/processor
+SCHEMA_PATH = BASE_DIR.parent / "config" / "schema" / "food_event_schema.json"
 logger = get_logger("Schemas")
 
 

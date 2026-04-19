@@ -11,7 +11,7 @@ build/
 
 
 credentials/
-*.json
+*json
 
 data/
 reports/
@@ -19,3 +19,5 @@ reports/
 .vscode/
 
 __init__.py
+
+!app/config/schema/**
